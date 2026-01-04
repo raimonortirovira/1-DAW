@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera página</title>
+</head>
+
+<body>
+    <h1>Pepinos Manolo</h1>
+
+    <a href="https://www.agroboca.com/comprar/pepinos">Visitar tienda pepinos</a>
+
+    <p>
+        <img src="pepino.png" height="75" width="75" alt="Pepino vigoroso y tieso" title="icono de pepino">
+    </p>
+
+    <h2>Tipos de pepino</h2>
+    <ul>
+        <li><a href="https://www.agroboca.com/comprar/pepinos" target="_blank">Pepino moreno</a></li>
+        <li>Pepino rubio</li>
+        <li>Pepino albino</li>
+    </ul>
+
+    <br>
+    <h3>Pepinos Manolo</h3>
+    <br>
+
+    <p>Los <strong>mejores</strong> pepinos del mundo</p>
+    <p>¡Pruébalos ya!</p>
+
+    <section id="pepinos">
+
+
+        <h2>Mis pedidos</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Nº Pedido</th>
+                    <th>Fecha</th>
+                    <th>Importe</th>
+                    <th colspan="2">Ver detalles</th>
+                </tr>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>#012</td>
+                    <td>14/08/2025</td>
+                    <td>221€</td>
+                    <td><a href="https://www.agroboca.com/comprar/pepinos" target="_blank">Visitar tienda</a></td>
+                </tr>
+                <tr>
+                    <td>#013</td>
+                    <td>14/01/2025</td>
+                    <td>221€</td>
+                    <td><a href="https://www.agroboca.com/comprar/pepinos">Visitar tienda</a></td>
+                </tr>
+                <tr>
+                    <td>#014</td>
+                    <td>14/01/2025</td>
+                    <td>52</td>
+                    <td>34</td>
+                     <td><a href="https://www.agroboca.com/comprar/pepinos">Visitar tienda</a></td>
+                </tr>
+                <tr>
+                    <td>#015</td>
+                    <td>14/01/2025</td>
+                    <td>221€</td>
+                    <td><a href="https://www.agroboca.com/comprar/pepinos">Visitar tienda</a></td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+
+    </section>
+    <p></p>
+    <p></p>
+    <p></p>
+
+
+
+
+    <section id="contacto">
+        <form>
+
+            <fieldset> 
+                <legend>Datos básicos</legend>
+
+                <label>Nombre:
+                    <input type="text" placeholder="Escribe aquí tu nombre" required>
+                </label>
+                <p></p>
+
+                <label>Edad:
+                    <input type="number" min="10" max="20" step="1.5" placeholder="Escribe aquí tu edad" required>
+                </label>
+                <p></p>
+
+                <label>Fecha nacimiento</label>
+                <input type="date" placeholder="mm/dd/yyyy" required>
+                <p></p>
+
+                <label>Email</label>
+                <input type="email" placeholder="Escribe aquí tu correo" required>
+                <p></p>
+
+                <label>Teléfono:
+                    <input type="tel" placeholder="Tu teléfono" required>
+                </label>
+                <p></p>
+
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Fecha, hora y números</legend>
+                <label>Hora preferida:
+                    <input type="time">
+                </label>
+                <p></p>
+                     
+                <label>Cita (Fecha y hora):
+                    <input type="datetime-local">
+                </label>
+                <p></p>
+
+                <label>Mes:
+                    <input type="month">
+                </label>
+                <p></p>
+
+                <label>Prioridad 0-100:</label>
+                    <input type="range" min"0" max="1000" value="20">
+                
+                <p></p>
+
+                  <label>Color:
+                    <input type="color">
+                </label>
+                <p></p>
+
+
+                
+            </fieldset>
+            <legend>Selectores</legend>
+                <fieldset>
+                    <legend> <strong>Tipo de pepino</strong></legend>
+                    <input type="radio" name="tipoPepino" value="moreno">
+                    <label>Pepino Moreno</label>
+
+                    <input type="radio" name="tipoPepino" value="moreno">
+                    <label>Pepino Rubio</label>
+
+                    <input type="radio" name="tipoPepino" value="moreno">
+                    <label>Pepino Albino</label>
+                </fieldset>
+            <fieldset>
+
+            </fieldset>
+
+            <button type="submit">Enviar</button>
+        </form>
+
+    </section>
+
+
+
+
+
+</body>
+
+</html>
